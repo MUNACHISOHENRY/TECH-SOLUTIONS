@@ -1,0 +1,5 @@
+{
+  "name": "SubSplit - Shared Subscription Manager",
+  "description": "A smart subscription tracking tool that helps roommates, families, and friends track shared recurring expenses. Features AI-powered bill parsing to instantly organize costs and calculate settlements.",
+  "requestFramePermissions": []
+}
